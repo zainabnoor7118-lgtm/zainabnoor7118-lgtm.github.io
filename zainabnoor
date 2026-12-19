@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zainab Noor | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+    }
+    h1 { margin-bottom: 0; }
+    .tagline { color: #555; margin-top: 5px; }
+    h2 {
+      border-bottom: 2px solid #2a7f62;
+      padding-bottom: 4px;
+      margin-top: 40px;
+      color: #2a7f62;
+    }
+    .project {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    .project h3 { margin-top: 0; }
+    .status {
+      display: inline-block;
+      font-size: 0.8em;
+      background: #e6f4ee;
+      color: #2a7f62;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+    a { color: #2a7f62; }
+  </style>
+</head>
+<body>
+
+  <h1>Zainab Noor</h1>
+  <p class="tagline">Biochemistry student | Drug discovery enthusiast</p>
+
+  <h2>About Me</h2>
+  <p>
+    I am a biochemistry student with a strong interest in drug discovery.
+    My work focuses on computational (in silico) approaches to find
+    potential inhibitors and therapeutic candidates against infectious diseases.
+  </p>
+
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>Screening of Natural Flavonoids as Inhibitors of Yersinia YopH</h3>
+    <p>
+      Computational screening of natural flavonoids to identify potential
+      inhibitors of YopH, a key virulence factor of <em>Yersinia</em>.
+    </p>
+    <p><a href="https://github.com/yourusername/yoph-flavonoid-screening">View on GitHub</a></p>
+  </div>
+
+  <div class="project">
+    <h3>In Silico Antimicrobial and Antitubercular Peptide Discovery</h3>
+    <span class="status">Ongoing</span>
+    <p>
+      An in silico approach to discovering peptides with antimicrobial
+      and antitubercular potential.
+    </p>
+    <p><a href="https://github.com/yourusername/antitubercular-peptide-discovery">View on GitHub</a></p>
+  </div>
+
+  <h2>Skills and Interests</h2>
+  <ul>
+    <li>Drug discovery and molecular docking</li>
+    <li>In silico peptide design</li>
+    <li>Python for bioinformatics</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>
+    Email: <!-- zainabnoor7118@gmail.com -->
+  </p>
+
+</body>
+</html>
